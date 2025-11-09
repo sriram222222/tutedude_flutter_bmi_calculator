@@ -1,5 +1,17 @@
 import 'package:flutter/material.dart';
 
+const numberTextStyle = TextStyle(
+  color: Colors.white,
+  fontSize: 30,
+  fontWeight: FontWeight.bold,
+);
+
+const textStyle = TextStyle(
+  color: Colors.white60,
+  fontSize: 30,
+  fontWeight: FontWeight.bold,
+);
+
 const backgroundColor = Color(0xFF131145);
 var selectedColor = Color(0xff062840);
 var blueColor = Color(0xff033e66);
